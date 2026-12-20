@@ -2,8 +2,9 @@ import os
 from pathlib import Path
 
 TEXT = (
-    "u up? the vacuum moved on its own again. i barked it into the corner "
-    "but it is still plugged in. bring treats, we negotiate from strength"
+    "u up? vacuum moved by itself again. i barked it into the corner, "
+    "but it's still plugged in and plotting. bring treats. we negotiate "
+    "from strength"
 )
 
 
